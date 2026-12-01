@@ -18,6 +18,9 @@
         .font-script { font-family: 'Alex Brush', cursive; }
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
     </style>
+
+    <!-- Cookie banner + Google Analytics (loads only after consent) -->
+    <script src="cookie-consent.js" defer></script>
 </head>
 <body class="bg-[#121212] text-stone-200 antialiased selection:bg-[#F5B041] selection:text-black">
 
@@ -277,7 +280,7 @@
 
             <form action="https://api.web3forms.com/submit" method="POST" class="mt-12 bg-[#1C1C1C] p-8 sm:p-10 rounded-2xl border border-[#F5B041]/30 shadow-2xl space-y-6">
                 <input type="hidden" name="access_key" value="ea0c65ab-a19c-4bb5-a899-23e511f9abe4">
-                <input type="hidden" name="redirect" value="https://celebrantpamceremonies.netlify.app/thank-you.html">
+                <input type="hidden" name="redirect" value="https://celebrantpamceremonies.ie/thank-you.html">
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div>
@@ -361,6 +364,7 @@
 
             <div class="mt-12 pt-6 border-t border-stone-800 text-center text-xs text-stone-500">
                 <p>&copy; 2026 Celebrant Pam Ceremonies. All rights reserved.</p>
+                <button type="button" data-cookie-settings class="mt-3 underline hover:text-[#F5B041] transition-colors">Cookie settings</button>
             </div>
         </div>
     </footer>
