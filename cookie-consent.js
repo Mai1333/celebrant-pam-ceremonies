@@ -102,7 +102,7 @@
                 '<h2>Your privacy</h2>' +
                 '<p>With your permission, we use Google Analytics cookies to see how people use this site and help us improve it. ' +
                 'They are only set if you accept. You can change your mind any time under &ldquo;Cookie settings&rdquo; at the bottom of the page. ' +
-                '<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses this data</a></p>' +
+                '<a href="privacy.html">Read our Privacy Notice</a></p>' +
             '</div>' +
             '<div class="cookie-banner__buttons">' +
                 '<button type="button" data-choice="declined">Decline</button>' +
